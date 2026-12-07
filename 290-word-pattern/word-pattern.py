@@ -5,4 +5,4 @@ class Solution:
         if len(pattern) != len(words):
             return False
 
-        return len(set(pattern)) == len(set(words)) == len(set(zip(pattern, words)))
+        return len(set(zip(pattern, words)))==len(set(pattern)) == len(set(words))
